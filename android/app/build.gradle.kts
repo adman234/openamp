@@ -68,7 +68,7 @@ dependencies {
     implementation("androidx.documentfile:documentfile:1.1.0")
 
     implementation("androidx.media3:media3-exoplayer:1.11.2")
-    implementation("androidx.media3:media3-session:1.5.1")
+    implementation("androidx.media3:media3-session:1.11.2")
 
     implementation("com.squareup.okhttp3:okhttp:4.12.1")
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
